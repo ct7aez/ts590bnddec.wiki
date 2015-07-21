@@ -1,7 +1,7 @@
 Welcome to the ts590bnddec wiki!
 
 
-Welcome to the ts590bnddec_fntpnl wiki! Connector Pins as seen from the front side of the pcb:
+Welcome to the ts590bnddec wiki! Connector Pins as seen from the front side of the pcb:
 
 2 4 6 8 10 12 14 16
 
